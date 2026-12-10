@@ -12,16 +12,19 @@ Client source code stays private. Each project below has a public showcase repo 
 
 ### 🧾 Car Care Service Station: billing desktop app
 **C# · .NET Framework 4.7.2 · WinForms · SQLite · PdfSharp**
+
 Windows billing software used day to day by a car service station in Ahmedabad. It handles invoices, estimates that convert into invoices, and printed job cards. It also covers UPI QR payments on invoices, real multi-page A4 PDF export, sending PDFs to WhatsApp through Windows Share, and safe backup restore that can merge records.
 → [Showcase](https://github.com/mktechtut/carcare-service-station-showcase)
 
 ### 💳 Payment Sheet Generator: internal web app
 **Node.js · Express · sql.js (SQLite) · ExcelJS · bcrypt**
+
 An office web app for a construction firm's accounts team: five users on the local network. It manages parties and their bank details, does bulk Excel uploads, numbers payment sheets per department, and exports bank payment files. It keeps an audit log, rate-limits logins, and installs as a Windows service that starts with the server.
 → [Showcase](https://github.com/mktechtut/payment-sheet-generator-showcase)
 
 ### 🏙️ Binori Group: real estate website
 **HTML · CSS · JavaScript**
+
 A single-page website for an Ahmedabad property developer. Its hero is a film of a tower that plays as you scroll, from the rooftop down to the entrance. Below it are the project showcases and a site-visit booking flow. It's built without a framework.
 → [Showcase](https://github.com/mktechtut/binori-group-website-showcase)
 
