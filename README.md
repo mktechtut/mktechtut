@@ -22,10 +22,10 @@ Windows billing software used day to day by a car service station in Ahmedabad. 
 An office web app for a construction firm's accounts team: five users on the local network. It manages parties and their bank details, does bulk Excel uploads, numbers payment sheets per department, and exports bank payment files. It keeps an audit log, rate-limits logins, and installs as a Windows service that starts with the server.
 → [Showcase](https://github.com/mktechtut/payment-sheet-generator-showcase)
 
-### Binori Group: real estate website
-**HTML · CSS · JavaScript**
+### Binori Group: real estate website (two designs)
+**HTML · CSS · JavaScript · GSAP · Lenis**
 
-A single-page website for an Ahmedabad property developer. Its hero is a film of a tower that plays as you scroll, from the rooftop down to the entrance. Below it are the project showcases and a site-visit booking flow. It's built without a framework.
+Two full design directions for an Ahmedabad property developer. Design 1 is a dark, cinematic page whose hero is a film of a tower that plays as you scroll, from the rooftop down to the entrance. Design 2 is warm and editorial: a dusk descent of a sandstone tower, a press-and-hold moment that lights its windows, and Binori's logo rebuilt as a skyline of lines that runs through the whole page.
 → [Showcase](https://github.com/mktechtut/binori-group-website-showcase)
 
 ---
